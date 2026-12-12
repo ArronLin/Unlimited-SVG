@@ -8,8 +8,8 @@
 
 <h1 align="center">Unlimited SVG Works</h1>
 <div align="center">
-
 <a href="https://trendshift.io/repositories/390540?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-390540" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/390540/daily?language=Python" alt="baidu%2FUnlimited-SVG | Trendshift" width="250" height="55"/></a>
+</div>
 <div align="center">
   <a href="https://github.com/baidu/Unlimited-SVG">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" />
