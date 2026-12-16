@@ -7,21 +7,28 @@
 <hr>
 
 <h1 align="center">Unlimited SVG Works</h1>
+
 <div align="center">
 <a href="https://trendshift.io/repositories/390540?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-390540" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/390540/daily?language=Python" alt="baidu%2FUnlimited-SVG | Trendshift" width="250" height="55"/></a>
-</div>
+
 <div align="center">
   <a href="https://github.com/baidu/Unlimited-SVG">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" />
   </a>
-  <a href="https://arxiv.org/abs/2612.24780">
-    <img alt="arXiv" src="https://img.shields.io/badge/arXiv-Unlimited OCR Works-b31b1b?logo=arxiv&logoColor=white" />
-  </a>
   <a href="https://huggingface.co/baidu/Unlimited-SVG">
     <img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107?color=ffc107&logoColor=white" />
   </a>
+ <a href="https://modelscope.cn/models/baidu/Unlimited-SVG">
+   <img src="https://img.shields.io/badge/ModelScope-Model-624aff?logo=modelscope" />
+ </a>
+</div>
+
+<div align="center">
   <a href="https://Unlimited-SVG.github.io" target="_blank">
     <img alt="Blog" src="https://img.shields.io/badge/Blog-Unlimited--SVG-5B5BD6?logo=gitbook&logoColor=white" />
+  </a>
+  <a href="https://arxiv.org/abs/2612.24780">
+    <img alt="arXiv" src="https://img.shields.io/badge/arXiv-Technical Report-b31b1b?logo=arxiv&logoColor=white" />
   </a>
   <a href="https://x.com/Baidu_Inc" target="_blank">
     <img alt="Twitter Follow" src="https://img.shields.io/badge/Twitter-Baidu Inc.-white?logo=x&logoColor=white" />
