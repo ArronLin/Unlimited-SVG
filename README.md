@@ -322,10 +322,15 @@ Run inference in a second terminal once the server is ready.
 ## Citation
 
 ```bibtex
-@article{liu2026unlimitedsvg,
-  title={Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything},
-  author={Liu, Fanfan and Yin, Youyang and Huang, Mingxin and Chen, Jinyue and Zhao, Xin and Lin, Kangheng and Zhang, Yichen and Zhang, Zefeng and Nie, Shuaiyi and Zhang, Zhenyu and YY},
-  journal={arXiv preprint arXiv:2612.24780},
-  year={2026}
+@misc{liu2026unlimitedsvg,
+  title = {Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything},
+  author = {Fanfan Liu and Youyang Yin and Mingxin Huang and Jinyue Chen and
+            Xin Zhao and Kangheng Lin and Yichen Zhang and Zefeng Zhang and
+            Shuaiyi Nie and Zhenyu Zhang and YY},
+  year = {2026},
+  eprint = {2612.24780},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.24780}
 }
 ```
